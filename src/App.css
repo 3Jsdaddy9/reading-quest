@@ -1,0 +1,31 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', 'Apple SD Gothic Neo', sans-serif;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, rgba(240, 142, 81, 0.18), transparent 28%),
+    radial-gradient(circle at 20% 80%, rgba(76, 167, 139, 0.16), transparent 28%),
+    #090d16;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+a {
+  text-decoration: none;
+}
+
+input {
+  font-family: inherit;
+}

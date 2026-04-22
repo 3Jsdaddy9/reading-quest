@@ -1,0 +1,70 @@
+.garden-summary {
+  min-height: 100vh;
+  background: linear-gradient(160deg, #fdf0ff, #fff5f8);
+  color: #4a3060;
+  padding-bottom: 2rem;
+}
+.garden-summary__header {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding: 1rem 1.25rem;
+  background: rgba(255,255,255,.7);
+  border-bottom: 1px solid rgba(199,125,255,.15);
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(8px);
+}
+.garden-summary__back { color: #9a70cc; font-size: 1.1rem; }
+.garden-summary__header h2 { font-size: 1.1rem; font-weight: 800; }
+
+.garden-summary__hero {
+  text-align: center;
+  padding: 2rem 1.25rem 1rem;
+}
+.garden-summary__flowers { font-size: 2.5rem; font-weight: 800; color: #c77dff; margin-bottom: .5rem; }
+.garden-summary__hero p { color: #7a5099; font-size: .9rem; }
+
+.garden-summary__stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: .75rem;
+  padding: 1rem 1.25rem;
+}
+.garden-summary__stat {
+  background: #fff;
+  border: 1px solid rgba(199,125,255,.2);
+  border-radius: 1rem;
+  padding: 1rem .75rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+  box-shadow: 0 2px 12px rgba(199,125,255,.06);
+}
+.garden-summary__val { font-size: 1.2rem; font-weight: 800; color: #c77dff; }
+.garden-summary__label { font-size: .7rem; color: #9a8aaa; text-transform: uppercase; letter-spacing: .08em; }
+
+.garden-summary__books { padding: 0 1.25rem 1rem; }
+.garden-summary__books h4 { font-size: .78rem; text-transform: uppercase; color: #9a70cc; margin-bottom: .6rem; }
+.garden-summary__book {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  padding: .5rem .75rem;
+  background: #fff;
+  border-radius: .6rem;
+  font-size: .85rem;
+  margin-bottom: .3rem;
+  border: 1px solid rgba(199,125,255,.15);
+}
+
+.garden-summary__tip {
+  margin: 0 1.25rem;
+  background: rgba(199,125,255,.08);
+  border: 1px solid rgba(199,125,255,.2);
+  border-radius: 1rem;
+  padding: 1rem;
+}
+.garden-summary__tip h4 { font-size: .8rem; text-transform: uppercase; color: #9a70cc; margin-bottom: .4rem; }
+.garden-summary__tip p { font-size: .85rem; color: #7a5099; line-height: 1.5; }

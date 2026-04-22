@@ -1,0 +1,152 @@
+.garden-home {
+  min-height: 100vh;
+  background: linear-gradient(160deg, #fdf0ff, #fff5f8);
+  color: #4a3060;
+  padding-bottom: 5rem;
+}
+
+.garden-home__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  background: rgba(255,255,255,.7);
+  border-bottom: 1px solid rgba(199,125,255,.15);
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(8px);
+}
+.garden-home__back { color: #9a70cc; font-size: 1.1rem; }
+.garden-home__title { display: flex; align-items: center; gap: .5rem; }
+.garden-home__title h1 { font-size: 1.1rem; font-weight: 800; color: #4a3060; }
+.garden-home__flowers-count { font-size: 1rem; font-weight: 700; color: #c77dff; }
+
+.garden-home__streak {
+  text-align: center;
+  font-size: .85rem;
+  color: #c77dff;
+  padding: .5rem;
+  font-weight: 600;
+}
+
+/* Flower garden */
+.garden-home__garden {
+  padding: 1rem 1.25rem;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.flower-garden {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  justify-content: center;
+  max-width: 300px;
+}
+.flower-garden__flower {
+  font-size: 1.6rem;
+  animation: bloom .4s ease-out both;
+  display: inline-block;
+}
+@keyframes bloom {
+  from { transform: scale(0) rotate(-30deg); opacity: 0; }
+  to { transform: scale(1) rotate(0); opacity: 1; }
+}
+.flower-garden__empty { color: #c77dff; font-size: .9rem; opacity: .7; }
+
+/* Guide card */
+.garden-home__guide { padding: 0 1.25rem 1rem; }
+.garden-home__guide-card {
+  background: #fff;
+  border: 1px solid rgba(199,125,255,.2);
+  border-radius: 1.25rem;
+  padding: 1.25rem;
+  display: flex;
+  gap: 1rem;
+  box-shadow: 0 4px 20px rgba(199,125,255,.08);
+  margin-bottom: 1rem;
+}
+.garden-home__guide-icon { font-size: 2.5rem; flex-shrink: 0; }
+.garden-home__guide-content { flex: 1; }
+.garden-home__guide-content h3 { font-size: .7rem; text-transform: uppercase; color: #9a70cc; letter-spacing: .1em; margin-bottom: .25rem; }
+.garden-home__book-title { font-size: 1rem; font-weight: 800; color: #4a3060; }
+.garden-home__book-author { font-size: .78rem; color: #9a8aaa; margin-top: .15rem; }
+.garden-home__tip { font-size: .78rem; color: #7a5099; margin-top: .5rem; line-height: 1.4; background: rgba(199,125,255,.08); padding: .4rem .6rem; border-radius: .5rem; }
+
+.garden-home__actions { display: flex; flex-direction: column; gap: .6rem; }
+.garden-home__yt-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .4rem;
+  background: #fff0f8;
+  border: 1px solid rgba(255,133,161,.3);
+  color: #d63384;
+  font-weight: 700;
+  padding: .7rem;
+  border-radius: .75rem;
+  font-size: .9rem;
+  transition: background .15s;
+}
+.garden-home__yt-btn:hover { background: #ffe0f0; }
+.garden-home__start-btn {
+  background: linear-gradient(135deg, #c77dff, #ff85a1);
+  color: #fff;
+  font-weight: 800;
+  padding: .85rem;
+  border-radius: .75rem;
+  font-size: 1rem;
+  transition: opacity .15s;
+}
+.garden-home__start-btn:hover { opacity: .88; }
+.garden-home__done {
+  text-align: center;
+  color: #c77dff;
+  font-weight: 700;
+  font-size: .95rem;
+  padding: .75rem;
+  background: rgba(199,125,255,.08);
+  border-radius: .75rem;
+}
+
+/* Calendar */
+.garden-home__calendar { padding: 0 1.25rem; }
+.garden-home__calendar h4 { font-size: .78rem; text-transform: uppercase; color: #9a70cc; letter-spacing: .1em; margin-bottom: .6rem; }
+.garden-home__week { display: grid; grid-template-columns: repeat(5, 1fr); gap: .5rem; }
+.garden-home__day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .25rem;
+  padding: .5rem .3rem;
+  background: #fff;
+  border: 1px solid rgba(199,125,255,.15);
+  border-radius: .75rem;
+  font-size: .75rem;
+  color: #9a8aaa;
+}
+.garden-home__day.done { background: rgba(199,125,255,.1); border-color: rgba(199,125,255,.3); }
+
+/* Nav */
+.garden-nav {
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  display: flex;
+  background: rgba(255,255,255,.9);
+  border-top: 1px solid rgba(199,125,255,.15);
+  padding: .5rem 0 calc(.5rem + env(safe-area-inset-bottom));
+  backdrop-filter: blur(8px);
+}
+.garden-nav__btn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .2rem;
+  font-size: .7rem;
+  color: #9a8aaa;
+  padding: .4rem;
+  transition: color .15s;
+}
+.garden-nav__btn.active, .garden-nav__btn:hover { color: #c77dff; }

@@ -1,0 +1,127 @@
+.jay-home {
+  min-height: 100vh;
+  background: #0a0e1a;
+  color: #e8e8f0;
+  padding-bottom: 5rem;
+}
+
+/* Header */
+.jay-home__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  background: rgba(255,255,255,.03);
+  border-bottom: 1px solid rgba(255,255,255,.06);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(8px);
+}
+.jay-home__back { color: #9aa0b4; font-size: 1.1rem; padding: .25rem; }
+.jay-home__profile { display: flex; align-items: center; gap: .5rem; }
+.jay-home__avatar { font-size: 1.5rem; }
+.jay-home__name { font-weight: 700; font-size: .95rem; }
+.jay-home__lv { font-size: .75rem; color: #ff6b2b; background: rgba(255,107,43,.15); padding: .15rem .45rem; border-radius: 999px; }
+.jay-home__coins { font-size: .9rem; font-weight: 700; color: #ffd700; }
+
+/* XP bar */
+.jay-home__xp { padding: .75rem 1.25rem .25rem; }
+.jay-home__xp-bar { height: 8px; background: rgba(255,255,255,.1); border-radius: 999px; overflow: hidden; }
+.jay-home__xp-fill { height: 100%; background: linear-gradient(90deg, #ff6b2b, #ff9500); border-radius: 999px; transition: width .5s ease; }
+.jay-home__xp-text { font-size: .72rem; color: #6b7280; margin-top: .3rem; display: block; text-align: right; }
+
+/* Streak */
+.jay-home__streak { text-align: center; font-size: .85rem; color: #ff9500; padding: .5rem; font-weight: 600; }
+
+/* Calendar */
+.jay-home__calendar { padding: 1rem 1.25rem; }
+.jay-home__calendar h3 { font-size: .8rem; text-transform: uppercase; letter-spacing: .1em; color: #6b7280; margin-bottom: .75rem; }
+.jay-home__week { display: grid; grid-template-columns: repeat(5, 1fr); gap: .5rem; }
+.jay-home__day {
+  display: flex; flex-direction: column; align-items: center; gap: .3rem;
+  padding: .6rem .3rem;
+  background: rgba(255,255,255,.04);
+  border-radius: .75rem;
+  border: 1px solid transparent;
+  transition: all .15s;
+  font-size: .75rem;
+  color: #6b7280;
+}
+.jay-home__day.today { border-color: #ff6b2b; background: rgba(255,107,43,.1); color: #ff6b2b; }
+.jay-home__day.done { background: rgba(76,175,80,.1); border-color: rgba(76,175,80,.3); }
+.jay-home__day.future { opacity: .4; cursor: not-allowed; }
+.jay-home__day:not(.future):hover { background: rgba(255,255,255,.08); }
+.jay-home__day-label { font-size: .7rem; font-weight: 700; }
+.jay-home__day-icon { font-size: 1.2rem; }
+.jay-home__day-date { font-size: .65rem; }
+
+/* Mission */
+.jay-home__mission { padding: 1rem 1.25rem; }
+.jay-home__mission-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: linear-gradient(135deg, #0f1628, #1a2340);
+  border: 1px solid rgba(255,107,43,.2);
+  border-radius: 1rem;
+  padding: 1rem;
+}
+.jay-home__mission-book { font-size: 2.5rem; }
+.jay-home__mission-info { flex: 1; }
+.jay-home__mission-info h4 { font-size: .7rem; text-transform: uppercase; color: #6b7280; margin-bottom: .2rem; }
+.jay-home__mission-title { font-size: .95rem; font-weight: 700; }
+.jay-home__mission-sub { font-size: .78rem; color: #9aa0b4; margin-top: .2rem; }
+.jay-home__mission-btn {
+  background: linear-gradient(135deg, #ff6b2b, #ff9500);
+  color: #fff;
+  font-weight: 800;
+  padding: .6rem 1rem;
+  border-radius: .75rem;
+  font-size: .85rem;
+  white-space: nowrap;
+  transition: opacity .15s;
+}
+.jay-home__mission-btn:hover { opacity: .9; }
+.jay-home__mission-done { color: #4caf50; font-weight: 700; font-size: .85rem; }
+
+/* Boss banner */
+.jay-home__boss-banner { padding: .5rem 1.25rem; }
+.jay-home__boss-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  background: linear-gradient(135deg, #1a0a2e, #2a1040);
+  border: 1px solid rgba(199,125,255,.3);
+  border-radius: 1rem;
+  color: #c77dff;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: opacity .15s;
+}
+.jay-home__boss-btn:hover { opacity: .85; }
+.jay-home__boss-sub { font-size: .75rem; color: #9a70cc; font-weight: 400; }
+
+/* Nav */
+.jay-nav {
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  display: flex;
+  background: #0d1220;
+  border-top: 1px solid rgba(255,255,255,.08);
+  padding: .5rem 0 calc(.5rem + env(safe-area-inset-bottom));
+}
+.jay-nav__btn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .2rem;
+  font-size: .7rem;
+  color: #6b7280;
+  padding: .4rem;
+  transition: color .15s;
+}
+.jay-nav__btn.active, .jay-nav__btn:hover { color: #ff6b2b; }

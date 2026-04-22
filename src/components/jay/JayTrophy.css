@@ -1,0 +1,77 @@
+.jay-trophy {
+  min-height: 100vh;
+  background: #0a0e1a;
+  color: #e8e8f0;
+  padding-bottom: 2rem;
+}
+.jay-trophy__header {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding: 1rem 1.25rem;
+  background: rgba(255,255,255,.03);
+  border-bottom: 1px solid rgba(255,255,255,.06);
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(8px);
+}
+.jay-trophy__back { color: #9aa0b4; font-size: 1.1rem; }
+.jay-trophy__header h2 { font-size: 1.1rem; font-weight: 800; }
+
+.jay-trophy__hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1.25rem 1rem;
+  text-align: center;
+}
+.jay-trophy__milestone-icon { font-size: 4rem; margin-bottom: .5rem; }
+.jay-trophy__milestone { font-size: 1.4rem; font-weight: 800; color: #ff6b2b; }
+.jay-trophy__lv { font-size: .85rem; color: #9aa0b4; margin-top: .25rem; }
+
+.jay-trophy__stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: .5rem;
+  padding: 1rem 1.25rem;
+}
+.jay-trophy__stat {
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.07);
+  border-radius: .75rem;
+  padding: .75rem .5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: .25rem;
+}
+.jay-trophy__stat-val { font-size: .95rem; font-weight: 800; }
+.jay-trophy__stat-label { font-size: .65rem; color: #6b7280; text-transform: uppercase; }
+
+.jay-trophy__words { padding: 0 1.25rem 1rem; }
+.jay-trophy__words h4 { font-size: .8rem; text-transform: uppercase; color: #6b7280; margin-bottom: .5rem; }
+.jay-trophy__word-list { display: flex; flex-wrap: wrap; gap: .4rem; }
+.jay-trophy__word-tag {
+  background: rgba(255,107,43,.1);
+  border: 1px solid rgba(255,107,43,.2);
+  color: #ff8c5a;
+  padding: .2rem .55rem;
+  border-radius: 999px;
+  font-size: .75rem;
+}
+
+.jay-trophy__milestones { padding: 0 1.25rem; }
+.jay-trophy__milestones h4 { font-size: .8rem; text-transform: uppercase; color: #6b7280; margin-bottom: .5rem; }
+.jay-trophy__milestone-row {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding: .6rem .75rem;
+  border-radius: .6rem;
+  font-size: .85rem;
+  color: #6b7280;
+  margin-bottom: .25rem;
+}
+.jay-trophy__milestone-row.unlocked { background: rgba(255,107,43,.08); color: #e8e8f0; }
+.jay-trophy__milestone-row span:nth-child(2) { flex: 1; }
+.jay-trophy__milestone-row span:nth-child(3) { font-size: .75rem; color: #6b7280; }

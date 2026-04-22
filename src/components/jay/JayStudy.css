@@ -1,0 +1,158 @@
+.jay-study {
+  min-height: 100vh;
+  background: #0a0e1a;
+  color: #e8e8f0;
+  display: flex;
+  flex-direction: column;
+}
+.jay-study__header {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding: 1rem 1.25rem;
+  background: rgba(255,255,255,.03);
+  border-bottom: 1px solid rgba(255,255,255,.06);
+  font-weight: 600;
+  font-size: .9rem;
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(8px);
+}
+.jay-study__back { color: #9aa0b4; font-size: 1.1rem; }
+.jay-study__book { flex: 1; }
+.jay-study__date { font-size: .75rem; color: #6b7280; }
+
+.jay-study__progress {
+  display: flex;
+  gap: .4rem;
+  padding: 1rem 1.25rem .5rem;
+  justify-content: center;
+}
+.jay-study__step-dot {
+  width: 28px; height: 6px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.1);
+  transition: background .3s;
+}
+.jay-study__step-dot.done { background: #4caf50; }
+.jay-study__step-dot.active { background: #ff6b2b; }
+
+.jay-study__card {
+  flex: 1;
+  margin: .75rem 1.25rem;
+  background: linear-gradient(135deg, #0f1628, #1a2340);
+  border: 1px solid rgba(255,107,43,.15);
+  border-radius: 1.25rem;
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+}
+.jay-study__step-icon { font-size: 3rem; }
+.jay-study__step-label { font-size: 1.3rem; font-weight: 800; }
+.jay-study__step-desc { font-size: .88rem; color: #9aa0b4; }
+
+/* YouTube */
+.jay-study__youtube { display: flex; flex-direction: column; align-items: center; gap: .75rem; width: 100%; }
+.jay-study__yt-btn {
+  background: #ff0000;
+  color: #fff;
+  font-weight: 700;
+  padding: .75rem 1.5rem;
+  border-radius: .75rem;
+  font-size: .95rem;
+  display: inline-block;
+  transition: opacity .15s;
+}
+.jay-study__yt-btn:hover { opacity: .85; }
+.jay-study__hint { font-size: .78rem; color: #6b7280; }
+
+/* Echo */
+.jay-study__echo { display: flex; flex-direction: column; align-items: center; gap: 1rem; width: 100%; }
+.jay-study__echo-count { display: flex; gap: 1rem; justify-content: center; }
+.jay-study__echo-circle {
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.08);
+  border: 2px solid rgba(255,255,255,.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  font-weight: 800;
+  transition: all .3s;
+}
+.jay-study__echo-circle.done { background: rgba(76,175,80,.2); border-color: #4caf50; }
+.jay-study__echo-hint { font-size: .82rem; color: #9aa0b4; }
+.jay-study__echo-btn {
+  background: linear-gradient(135deg, #ff6b2b, #ff9500);
+  color: #fff;
+  font-weight: 800;
+  padding: .75rem 2rem;
+  border-radius: .75rem;
+  font-size: 1rem;
+  transition: opacity .15s;
+}
+.jay-study__echo-btn:hover { opacity: .85; }
+
+/* Words */
+.jay-study__words { width: 100%; display: flex; flex-direction: column; gap: .75rem; }
+.jay-study__word-input-row { display: flex; gap: .5rem; }
+.jay-study__word-input {
+  flex: 1;
+  padding: .6rem .9rem;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: .6rem;
+  color: #e8e8f0;
+  font-size: .9rem;
+}
+.jay-study__word-input:focus { outline: none; border-color: #ff6b2b; }
+.jay-study__word-add {
+  background: #ff6b2b;
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 700;
+  width: 40px; height: 40px;
+  border-radius: .6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.jay-study__word-list { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: center; }
+.jay-study__word-tag {
+  background: rgba(255,107,43,.15);
+  border: 1px solid rgba(255,107,43,.3);
+  color: #ff6b2b;
+  padding: .25rem .6rem;
+  border-radius: 999px;
+  font-size: .8rem;
+  display: flex;
+  align-items: center;
+  gap: .3rem;
+}
+.jay-study__word-tag button { color: #ff6b2b; font-size: .8rem; padding: 0; }
+.jay-study__word-count { font-size: .78rem; color: #6b7280; }
+
+.jay-study__next {
+  background: linear-gradient(135deg, #ff6b2b, #ff9500);
+  color: #fff;
+  font-weight: 800;
+  padding: .85rem 2rem;
+  border-radius: .75rem;
+  font-size: 1rem;
+  width: 100%;
+  margin-top: auto;
+  transition: opacity .15s;
+}
+.jay-study__next:hover:not(:disabled) { opacity: .85; }
+.jay-study__next:disabled { opacity: .4; cursor: not-allowed; }
+
+.jay-study__reward-preview {
+  text-align: center;
+  font-size: .78rem;
+  color: #6b7280;
+  padding: .75rem;
+}
